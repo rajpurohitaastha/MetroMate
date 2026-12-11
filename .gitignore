@@ -1,0 +1,32 @@
+
+# Java compiled files
+*.class
+
+# Maven build files
+target/
+.mvn/wrapper/maven-wrapper.jar
+
+# Eclipse files
+.project
+.classpath
+.settings/
+.factorypath
+
+# IntelliJ files
+.idea/
+*.iml
+
+# VS Code settings
+.vscode/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
